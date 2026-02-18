@@ -6,7 +6,7 @@ public class Stack {
         s.add(0, element);
     }
     public int pop(){
-        return s.get(0);
+        return s.remove(0);
     }
     int peek(){
         return s.get(0);
