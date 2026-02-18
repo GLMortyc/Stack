@@ -15,11 +15,11 @@ public class Main {
             } else if (x == 2) {
                 stack1.pop();
             } else if (x == 3) {
-                System.out.println(stack1.peek());
+                stack1.peek();
             } else if (x == 4) {
-                System.out.println(stack1.size());
+                stack1.size();
             } else if (x == 5) {
-                System.out.println(stack1.isEmpty());
+                stack1.isEmpty();
             }
         }
     }
