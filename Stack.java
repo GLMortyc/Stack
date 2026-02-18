@@ -9,12 +9,15 @@ public class Stack {
         return s.remove(0);
     }
     int peek(){
+        System.out.println(s.get(0));
         return s.get(0);
     }
     int size(){
+        System.out.println(s.size());
         return s.size();
     }
     boolean isEmpty(){
+        System.out.println(s.isEmpty());
         return s.isEmpty();
     }
 }
